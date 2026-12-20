@@ -3,14 +3,20 @@
 ## 🎯 Aim
 To write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
 
-## 🧠 Algorithm
-1. Get two integer inputs from the user.
-2. Use a **lambda function** to define a function `f` that returns `a + b`.
-3. Call the function with the user inputs and print the result.
+```python
+a = int(input())
+b = int(input())
 
-## 🧾 Program
-Add code here
+f = lambda a, b: a + b
+print(f(a, b))
+```
 
-## Output
+Output:
 
-## Result
+```
+5
+7
+12
+```
+
+Result: The program uses a lambda function to add two numbers and prints their sum.
